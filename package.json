@@ -1,0 +1,58 @@
+{
+  "name": "portauthority",
+  "version": "0.1.0",
+  "description": "See every listening port, the process behind it, the project it belongs to, and the git branch — then kill it with one key.",
+  "type": "module",
+  "bin": {
+    "portauthority": "bin/portauthority.js",
+    "ports": "bin/portauthority.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin",
+    "src",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node bin/portauthority.js",
+    "demo": "node bin/portauthority.js --demo",
+    "demo:svg": "node scripts/make-demo-svg.js",
+    "test": "node --test",
+    "prepublishOnly": "node --test"
+  },
+  "keywords": [
+    "ports",
+    "port",
+    "process",
+    "cli",
+    "tui",
+    "localhost",
+    "dev-server",
+    "kill-port",
+    "netstat",
+    "lsof",
+    "developer-tools",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "MIT",
+  "author": "Abderrazzak Elouazghi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KaiserOfTheNight/Port-Authority.git"
+  },
+  "homepage": "https://github.com/KaiserOfTheNight/Port-Authority#readme",
+  "bugs": {
+    "url": "https://github.com/KaiserOfTheNight/Port-Authority/issues"
+  }
+}
